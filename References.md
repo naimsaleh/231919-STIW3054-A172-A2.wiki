@@ -1,0 +1,4 @@
+1. Count words in a string method? (n.d.). Retrieved April 01, 2018, from https://stackoverflow.com/questions/5864159/count-words-in-a-string-method
+2. Paul, J. (n.d.). 3 ways to count words in Java String. Retrieved April 01, 2018, from http://www.java67.com/2016/09/3-ways-to-count-words-in-java-string.html
+3. Counting the number of characters from a text file. (n.d.). Retrieved April 01, 2018, from https://stackoverflow.com/questions/6831938/counting-the-number-of-characters-from-a-text-file
+4. Counting Characters In A Text File. - Java | Dream.In.Code. (n.d.). Retrieved April 01, 2018, from http://www.dreamincode.net/forums/topic/139572-counting-characters-in-a-text-file/
